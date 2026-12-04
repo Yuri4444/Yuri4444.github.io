@@ -4,7 +4,8 @@ Privacy Policy and Terms of Use for my apps.
 
 ## Encyclopedia of Animals
 
-- [Privacy Policy](animals/privacy-policy)
+- [Privacy Policy (Android)](animals/privacy-policy)
+- [Privacy Policy (iOS)](animals/ios/privacy-policy)
 - [Terms of Use](animals/terms-of-use)
 
 ## Encyclopedia of Dinosaurs

@@ -1,6 +1,6 @@
 # Encyclopedia of Animals — Privacy Policy
 
-**Effective date:** December 2, 2026
+**Effective date:** December 4, 2026
 
 This Privacy Policy applies to the **Encyclopedia of Animals** app for Android (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). The Application is free and supported by ads, with an optional paid subscription that removes ads.
 
@@ -26,7 +26,7 @@ This information is used to show ads, measure ad performance, understand how the
 
 The Application shows ads through **AppLovin MAX**, with ads also served by **Google AdMob** and **Unity Ads**. These networks may use the Advertising ID and other device data to show personalized or non-personalized ads.
 
-Where required by law (for example in the EEA, the United Kingdom and Switzerland), the Application asks for your consent through **Google User Messaging Platform** before personalized ads are shown. To change your choice later, clear the Application's data in your device settings (or reinstall the Application), and the consent form will be shown again.
+Where required by law (for example in the EEA, the United Kingdom and Switzerland), the Application asks for your consent through **Google User Messaging Platform** before personalized ads are shown. Ads are requested only after this choice is made. To change your choice later, open **Privacy settings** in the Application's support section (the item is shown where consent is required).
 
 You can also reset or delete your Advertising ID, or opt out of ad personalization, in your device settings: **Settings → Google → Ads** (or **Settings → Privacy → Ads**, depending on the device).
 
