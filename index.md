@@ -10,7 +10,9 @@ Privacy Policy and Terms of Use for my apps.
 
 ## Encyclopedia of Dinosaurs
 
-- [Privacy Policy](dinosaurs/privacy-policy)
-- [Terms of Use](dinosaurs/terms-of-use)
+- [Privacy Policy (Android)](dinosaurs/privacy-policy)
+- [Privacy Policy (iOS)](dinosaurs/ios/privacy-policy)
+- [Terms of Use (Android)](dinosaurs/terms-of-use)
+- [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
 Contact: [yberezhnyi@gmail.com](mailto:yberezhnyi@gmail.com)
