@@ -15,6 +15,13 @@ Privacy Policy and Terms of Use for my apps.
 - [Terms of Use (Android)](dinosaurs/terms-of-use)
 - [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
+## Motivation: Quotes & Widget (Android) / Mindspark: Daily Quotes (iOS)
+
+- [Privacy Policy (Android)](quotes/privacy-policy)
+- [Privacy Policy (iOS)](quotes/ios/privacy-policy)
+- [Terms of Use (Android)](quotes/terms-of-use)
+- [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
 ## QR Scanner
 
 - [Privacy Policy (Android)](qr-scanner/privacy-policy)
