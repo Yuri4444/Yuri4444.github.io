@@ -15,4 +15,9 @@ Privacy Policy and Terms of Use for my apps.
 - [Terms of Use (Android)](dinosaurs/terms-of-use)
 - [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
+## QR Scanner
+
+- [Privacy Policy (Android)](qr-scanner/privacy-policy)
+- [Terms of Use (Android)](qr-scanner/terms-of-use)
+
 Contact: [yberezhnyi@gmail.com](mailto:yberezhnyi@gmail.com)
