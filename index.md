@@ -15,6 +15,13 @@ Privacy Policy and Terms of Use for my apps.
 - [Terms of Use (Android)](dinosaurs/terms-of-use)
 - [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
+## Encyclopedia of Architecture (Android) / Archipedia: Castles & Temples (iOS)
+
+- [Privacy Policy (Android)](architecture/privacy-policy)
+- [Privacy Policy (iOS)](architecture/ios/privacy-policy)
+- [Terms of Use (Android)](architecture/terms-of-use)
+- [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
 ## Motivation: Quotes & Widget (Android) / Mindspark: Daily Quotes (iOS)
 
 - [Privacy Policy (Android)](quotes/privacy-policy)
