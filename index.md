@@ -34,4 +34,11 @@ Privacy Policy and Terms of Use for my apps.
 - [Privacy Policy (Android)](qr-scanner/privacy-policy)
 - [Terms of Use (Android)](qr-scanner/terms-of-use)
 
+## Car Encyclopedia & Garage
+
+- [Privacy Policy (Android)](auto/privacy-policy)
+- [Privacy Policy (iOS)](auto/ios/privacy-policy)
+- [Terms of Use (Android)](auto/terms-of-use)
+- [Terms of Use (iOS) — Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
 Contact: [yberezhnyi@gmail.com](mailto:yberezhnyi@gmail.com)
