@@ -1,6 +1,6 @@
 # Car Encyclopedia & Garage — Privacy Policy
 
-**Effective date:** December 18, 2026
+**Effective date:** December 21, 2026
 
 This Privacy Policy applies to the **Car Encyclopedia & Garage** app for Android devices (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on Google Play as: Устройство автомобиля и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Budowa samochodu i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. This Privacy Policy applies to the Application under any of these names. The Application is free to download, with optional paid purchases (a subscription or a one-time Lifetime purchase) that unlock all content.
 
@@ -44,6 +44,18 @@ Subscriptions and the one-time Lifetime purchase are processed by **Google Play*
 
 You can manage or cancel a subscription at any time in **Google Play → Profile → Payments & subscriptions → Subscriptions**. Purchases made with the same Google Account are restored automatically.
 
+## Invite a friend
+
+The Application lets you invite friends so that both of you get a week of Pro. This feature works only if you use it (open **Invite friends**, share your invitation or enter a code). Then:
+
+- The Application creates an **anonymous account** with Firebase Authentication. It has no name, email, phone number or password; it is only a random identifier (user ID) kept by the Application on your device.
+- Your **invitation code** (6 random letters and digits) and that anonymous user ID are stored in Google Cloud Firestore, so that a friend's app can check that the code exists.
+- When a friend enters your code, Firestore stores the code, both anonymous user IDs, the time it was entered and whether the friend opened the Application again on another day. This is how the Application counts accepted invitations and adds your free weeks of Pro.
+- **Installing from a link.** On Android, when the Application is installed from an invitation link, it reads the invitation code from the Google Play Install Referrer on its first launch, so the friend does not need to type it. Only the code is used.
+- No contacts, names, emails, phone numbers, garage data or purchase details are sent. Your friend never sees your user ID, and other users cannot read your invitations. Free weeks of Pro are recorded on your device.
+
+The Application does not ask for access to your contacts: you choose how to share the invitation through your device's share menu.
+
 ## Third-party services
 
 The Application uses the following services, each with its own privacy policy:
@@ -52,6 +64,7 @@ The Application uses the following services, each with its own privacy policy:
 - [Google Play Billing](https://policies.google.com/privacy)
 - [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 - [Firebase Crashlytics](https://firebase.google.com/support/privacy)
+- [Firebase Authentication and Cloud Firestore](https://firebase.google.com/support/privacy) (only for invitations)
 - [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy)
 - [Wikimedia Commons](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)
 
@@ -63,7 +76,7 @@ The Service Provider does not sell your personal information. Information is sha
 
 ## Data retention and deletion
 
-The Service Provider does not run its own servers and does not keep personal data. Data collected by third-party services is kept according to their policies; for example, Firebase Analytics data is retained for up to 14 months.
+The Service Provider does not run its own servers and does not keep personal data. Data collected by third-party services is kept according to their policies; for example, Firebase Analytics data is retained for up to 14 months. Invitation records (codes, anonymous user IDs and counters) are kept in Cloud Firestore while invitations are in use and contain no personal details.
 
 You can stop all data collection by uninstalling the Application, which also removes the data stored on your device. To ask for deletion of data associated with your device, contact the Service Provider at the email below.
 
