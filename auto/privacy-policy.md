@@ -2,7 +2,7 @@
 
 **Effective date:** December 18, 2026
 
-This Privacy Policy applies to the **Car Encyclopedia & Garage** app for Android devices (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on Google Play as: Энциклопедия авто и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Encyklopedia aut i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. This Privacy Policy applies to the Application under any of these names. The Application is free to download, with optional paid purchases (a subscription or a one-time Lifetime purchase) that unlock all content.
+This Privacy Policy applies to the **Car Encyclopedia & Garage** app for Android devices (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on Google Play as: Устройство автомобиля и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Budowa samochodu i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. This Privacy Policy applies to the Application under any of these names. The Application is free to download, with optional paid purchases (a subscription or a one-time Lifetime purchase) that unlock all content.
 
 ## Summary
 

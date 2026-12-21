@@ -2,7 +2,7 @@
 
 **Effective date:** December 18, 2026
 
-These Terms of Use apply to the **Car Encyclopedia & Garage** app for Android devices (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on Google Play as: Энциклопедия авто и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Encyklopedia aut i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. These Terms apply to the Application under any of these names. By downloading or using the Application you agree to these terms. Please read them carefully before using the Application.
+These Terms of Use apply to the **Car Encyclopedia & Garage** app for Android devices (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on Google Play as: Устройство автомобиля и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Budowa samochodu i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. These Terms apply to the Application under any of these names. By downloading or using the Application you agree to these terms. Please read them carefully before using the Application.
 
 ## License and intellectual property
 
