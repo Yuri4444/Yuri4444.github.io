@@ -1,8 +1,8 @@
 # Car Encyclopedia & Garage for iOS — Privacy Policy
 
-**Effective date:** December 21, 2026
+**Effective date:** December 22, 2026
 
-This Privacy Policy applies to the **Car Encyclopedia & Garage** app for iPhone and iPad (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on the App Store as: Устройство автомобиля и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Budowa samochodu i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. This Privacy Policy applies to the Application under any of these names. The Application is free to download, with optional paid purchases (a subscription or a one-time Lifetime purchase) that unlock all content.
+This Privacy Policy applies to the **Car Encyclopedia & Garage** app for iPhone and iPad (the "Application"), created by **Yurii Berezhnyi** (the "Service Provider"). In other languages the Application is listed on the App Store as: Устройство автомобиля и гараж, Enciclopedia de autos y garaje, Carros: enciclopédia e garagem, Auto-Lexikon & Garage, Encyclopédie auto et garage, Enciclopedia auto e garage, Budowa samochodu i garaż, Araba Ansiklopedisi ve Garaj, 車図鑑とガレージ管理. This Privacy Policy applies to the Application under any of these names. The Application is free to download, with optional paid purchases (a subscription or a one-time Lifetime purchase) that unlock additional features.
 
 ## Summary
 
@@ -65,17 +65,23 @@ The Application uses the following services, each with its own privacy policy:
 - [Apple Maps](https://www.apple.com/legal/privacy/data/en/apple-maps/)
 - [Wikimedia Commons](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)
 
-The Application also uses Apple's in-app rating prompt (StoreKit) to ask for a review in the App Store. The map of car makers' headquarters and plants is shown with Apple Maps and does not use your location. Photos and logos in the catalog are loaded from Wikimedia Commons servers (wikimedia.org), which receive your IP address when an image is downloaded.
+The Application also uses Apple's in-app rating prompt (StoreKit) to ask for a review in the App Store. To tell you about a new version, it asks the App Store for the latest version number; only the Application's own identifier and your device's region are sent. The map of car makers' headquarters and plants is shown with Apple Maps and does not use your location. Photos and logos in the catalog are loaded from Wikimedia Commons servers (wikimedia.org), which receive your IP address when an image is downloaded.
 
 ## Sharing of information
 
 The Service Provider does not sell your personal information. Information is shared only with the services listed above, which process it on the Service Provider's behalf or under their own policies. Information may also be disclosed if required by law or to protect the rights and safety of users and the Service Provider.
+
+The Application does not track you across other companies' apps and websites and does not use the Advertising Identifier (IDFA).
 
 ## Data retention and deletion
 
 The Service Provider does not run its own servers and does not keep personal data. Data collected by third-party services is kept according to their policies; for example, Firebase Analytics data is retained for up to 14 months. Invitation records (codes, anonymous user IDs and counters) are kept in Cloud Firestore while invitations are in use and contain no personal details.
 
 You can stop all data collection by deleting the Application, which also removes the data stored on your device. To ask for deletion of data associated with your device, contact the Service Provider at the email below.
+
+## Your rights
+
+Depending on where you live (for example in the European Union, the United Kingdom or California), you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to complain to your local data protection authority. Your garage data is under your control on your device. For analytics or invitation data, write to the email below; for invitation data, include your invitation code so that the record can be found.
 
 ## Children
 
